@@ -1,0 +1,5 @@
+model,ambang,precision,recall,f1,roc_auc,pr_auc
+Baseline: mayoritas (selalu 'tidak gagal'),0.5,0.0,0.0,0.0,0.5,0.2207
+Logistic Regression,0.483,0.2836,0.6766,0.3996,0.6317,0.3055
+Random Forest,0.464,0.2863,0.7068,0.4075,0.6428,0.3066
+Baseline: aturan 'gagal terakhir -> gagal lagi',,0.1244,0.1235,0.1239,0.5138,0.2221

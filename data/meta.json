@@ -1,0 +1,10 @@
+{
+  "updated": "2026-11-27",
+  "data_min": "2010-01-04",
+  "data_max": "2026-11-25",
+  "n_rows": 319039,
+  "model": "Random Forest",
+  "threshold": 0.464,
+  "test_start": "2023-05-02",
+  "test_end": "2026-11-25"
+}
